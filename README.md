@@ -1,4 +1,7 @@
 # SaccadeSync
+
+- Live version: <url> https://saccadesync.medinfpwr.com/ </url>
+
 ![Tech Stack](https://img.shields.io/badge/React-Frontend-blue)
 ![AI](https://img.shields.io/badge/MediaPipe-FaceLandmarker-green)
 ![Backend](https://img.shields.io/badge/Firebase-Serverless-orange)
